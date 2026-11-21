@@ -6,8 +6,8 @@ the .mov into iMovie or CapCut, lower the music track a little, record these
 lines, and export. Suggested split: Parth 1 to 4, Anay 5 to 7.
 
 **1. Hook (0:00 to 0:12)**
-> This is the air in Chicago. On June 26th, 2023, it read nine micrograms.
-> The next morning: one thirty-four. Some of the worst air on Earth.
+> This is the air in Chicago. On June 25th, 2023, it read nine micrograms.
+> Two days later: one thirty-four. Some of the worst air on Earth.
 
 **2. The decision (0:12 to 0:20)**
 > We built AirCast for one person: a school athletics director deciding today

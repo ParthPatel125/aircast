@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/hook.gif" alt="June 27, 2023: Chicago's air went from 9 to 134 micrograms overnight" width="840">
+  <img src="assets/hook.gif" alt="June 2023: Chicago's air went from 9 to 32 to 134 micrograms in two days" width="840">
 </p>
 
 **Track:** Climate
